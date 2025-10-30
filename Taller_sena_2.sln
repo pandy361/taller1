@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Taller_sena_2", "Taller_sena_2.csproj", "{1BCDE6F5-04CD-4DB3-AC68-4375A7B23C14}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1BCDE6F5-04CD-4DB3-AC68-4375A7B23C14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BCDE6F5-04CD-4DB3-AC68-4375A7B23C14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BCDE6F5-04CD-4DB3-AC68-4375A7B23C14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BCDE6F5-04CD-4DB3-AC68-4375A7B23C14}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8001EF9F-3EFF-47A0-AB89-752B1A67E6BB}
+	EndGlobalSection
+EndGlobal
